@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@mintlify/scraping": "^4.0.23"
+  },
+  "devDependencies": {
+    "mint": "^4.2.887"
+  },
+  "scripts": {
+    "dev": "mint dev",
+    "build": "mint validate",
+    "validate": "mint validate"
+  }
+}

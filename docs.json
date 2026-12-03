@@ -1,0 +1,95 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Telepie SMS Docs",
+  "logo": {
+    "dark": "/logo/dark.svg",
+    "light": "/logo/light-new.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#0D9373",
+    "light": "#07C983",
+    "dark": "#0D9373"
+  },
+
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@telepie.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://app.telepie.com"
+    }
+  },
+
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Home",
+        "groups": [
+          {
+            "group": "API Documentation",
+            "pages": ["introduction", "api-reference/api-key-auth"]
+          },
+
+          {
+            "group": "SMS",
+            "pages": [
+              "api-reference/campaigns/sms/send-single-sms",
+              "api-reference/campaigns/sms/send-bulk-sms",
+              "api-reference/campaigns/sms/get-messages",
+              "api-reference/campaigns/sms/get-templates",
+              "api-reference/campaigns/sms/get-headers"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  "api": {
+    "playground": {
+      "display": "interactive"
+    },
+    "mdx": {
+      "server": "https://one.telepie.com/client/v1/",
+      "auth": {
+        "method": "bearer",
+        "name": "Authorization"
+      }
+    }
+  },
+
+  "seo": {
+    "indexing": "all",
+    "metatags": {
+      "canonical": "https://doc.telepie.com"
+    }
+  },
+
+  "footer": {
+    "socials": {
+      "x": "https://x.com/telepie",
+      "facebook": "https://www.facebook.com/telepie",
+      "linkedin": "https://www.linkedin.com/company/telepietechnology/"
+    }
+  },
+
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  }
+}
